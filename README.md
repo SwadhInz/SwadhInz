@@ -4,7 +4,7 @@ Full-Stack Developer | SaaS Architect | Shopify Systems Engineer
 
 I design and build scalable software products, SaaS platforms, and high-performance ecommerce systems used by real businesses.
 
-With **10+ years of experience in full-stack development**, I specialize in building production-ready systems — from early MVPs to enterprise-scale platforms — with clean architecture, reliable infrastructure, and long-term scalability in mind. :contentReference[oaicite:0]{index=0}
+With **10+ years of experience in full-stack development**, I specialize in building production-ready systems — from early MVPs to enterprise-scale platforms — with clean architecture, reliable infrastructure, and long-term scalability in mind.
 
 My work focuses on solving real business problems through software: automation, scalable backend systems, modern frontend applications, and integrations that power real products.
 
@@ -52,7 +52,7 @@ An all-in-one project and task management platform combining boards, real-time c
 
 **Stack**
 
-Nuxt.js, Vue.js, NestJS, MongoDB, PostgreSQL, Redis, Socket.io, AWS :contentReference[oaicite:1]{index=1}
+Nuxt.js, Vue.js, NestJS, MongoDB, PostgreSQL, Redis, Socket.io, AWS
 
 ---
 
@@ -70,7 +70,7 @@ A next-generation print-on-demand platform with Shopify integration, bulk mockup
 
 **Stack**
 
-Nuxt.js, NestJS, PostgreSQL, MongoDB, Redis, ClickHouse, Typesense, AWS, Stripe, Shopify API :contentReference[oaicite:2]{index=2}
+Nuxt.js, NestJS, PostgreSQL, MongoDB, Redis, ClickHouse, Typesense, AWS, Stripe, Shopify API
 
 ---
 
@@ -88,7 +88,7 @@ A Shopify-like ecommerce platform enabling merchants to launch and manage online
 
 **Stack**
 
-Node.js, MongoDB, Redis, Docker, AWS, CDN :contentReference[oaicite:3]{index=3}
+Node.js, MongoDB, Redis, Docker, AWS, CDN
 
 ---
 
@@ -105,7 +105,7 @@ A high-performance system for generating photorealistic product mockups at scale
 
 **Stack**
 
-Nuxt.js, NestJS, PostgreSQL, Redis, AWS, GPU rendering, Canvas :contentReference[oaicite:4]{index=4}
+Nuxt.js, NestJS, PostgreSQL, Redis, AWS, GPU rendering, Canvas
 
 ---
 
@@ -123,7 +123,7 @@ A real-time music learning platform connecting instructors and students worldwid
 
 **Stack**
 
-Nuxt.js, NestJS, PostgreSQL, WebRTC, GetStream, AWS, Docker :contentReference[oaicite:5]{index=5}
+Nuxt.js, NestJS, PostgreSQL, WebRTC, GetStream, AWS, Docker
 
 ---
 
@@ -140,7 +140,7 @@ A SaaS platform for collecting, managing, and publishing authentic video testimo
 
 **Stack**
 
-Nuxt.js, Vue.js, NestJS, MongoDB, Redis, WebRTC, AWS :contentReference[oaicite:6]{index=6}
+Nuxt.js, Vue.js, NestJS, MongoDB, Redis, WebRTC, AWS
 
 ---
 
@@ -176,7 +176,7 @@ A full university management and automation system used by a major public univer
 
 **Stack**
 
-Nuxt.js, PostgreSQL, Docker, AWS :contentReference[oaicite:7]{index=7}
+Nuxt.js, PostgreSQL, Docker, AWS
 
 ---
 
@@ -191,19 +191,19 @@ Architected a high-fidelity rendering system producing realistic product preview
 - Reduced rendering latency from **40s → <10s**  
 - Supports **50K+ daily renders**  
 - 99.99% uptime  
-- Photorealistic ecommerce mockups :contentReference[oaicite:8]{index=8}
+- Photorealistic ecommerce mockups
 
 ---
 
 ### AI-Driven Product Customization
 
-Built LLM-powered visual customization pipelines while preserving real-world product constraints and print integrity. :contentReference[oaicite:9]{index=9}
+Built LLM-powered visual customization pipelines while preserving real-world product constraints and print integrity.
 
 ---
 
 ### Multi-Tenant Ecommerce Architecture
 
-Designed scalable ecommerce infrastructure capable of handling **100K+ products per tenant** with efficient search and data isolation. :contentReference[oaicite:10]{index=10}
+Designed scalable ecommerce infrastructure capable of handling **100K+ products per tenant** with efficient search and data isolation.
 
 ---
 
